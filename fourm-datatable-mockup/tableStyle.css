@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+h1 {
+    color: cadetblue;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th {
+    background-color: cadetblue;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background-color: white;
+}

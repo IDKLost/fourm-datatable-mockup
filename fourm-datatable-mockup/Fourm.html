@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College of IT Student Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>College of IT Student Form</h1>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Student ID</label>
+        <input type="text" id="studentId" placeholder="Enter Student ID">
+
+        <label>Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter Student Name">
+
+        <label>Email ID</label>
+        <input type="text" id="email" placeholder="Enter Email ID">
+
+        <label>Gender</label>
+        <input type="radio" name="gender" id="male" title="Male"> Male
+        <input type="radio" name="gender" id="female" title="Female"> Female
+
+        <br><br>
+
+        <label>Extra Skills</label>
+        <br>
+
+        <input type="checkbox" id="injaz" name="skills" title="INJAZ">
+        <label for="injaz">INJAZ</label>
+        <input type="checkbox" id="event" name="skills" title="Event">
+        <label for="event">Event</label>
+        <input type="checkbox" id="sports" name="skills" title="Sports">
+        <label for="sports">Sports</label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</div>
+
+</body>
+</html>
